@@ -11,9 +11,3 @@ OUR SERVICES
 [E-Commerce Website Design & Development Services](https://tma360.com/e-commerce-website-design-development-services/)
 OFFICE
 Johar Town, Lahore, South Asia
-150 The Street Rustington, BN16 3DA, UK
-[Facebook](https://www.facebook.com/techmediaagencytma)
- [Instagram](https://www.instagram.com/techmediatma/)
- [Product-hunt](https://www.pinterest.co.uk/TechMediaAgency/)
- [Linkedin](https://www.linkedin.com/company/techmediaagencytma/)
- Behance
